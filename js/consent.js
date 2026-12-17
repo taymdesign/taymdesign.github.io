@@ -13,7 +13,7 @@
 (function () {
   "use strict";
 
-  var GA_ID = "";       // ex.: "G-XXXXXXXXXX"
+  var GA_ID = "G-9SPE7NG2FW";
   var CLARITY_ID = "zugv7fjgms";
 
   var KEY = "tm-consent";
