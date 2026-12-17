@@ -14,7 +14,7 @@
   "use strict";
 
   var GA_ID = "";       // ex.: "G-XXXXXXXXXX"
-  var CLARITY_ID = "";  // ex.: "abcd1234ef"
+  var CLARITY_ID = "zugv7fjgms";
 
   var KEY = "tm-consent";
   var MAX_AGE = 180 * 24 * 60 * 60 * 1000;
